@@ -56,5 +56,6 @@ Once installed, the application is ready to use.
 - Internet connection may be required for initial model downloads or updates, depending on the release.
 
 ### Result
-[AI Face Swap Demo](demo.gif)
-
+<p align="center">
+  <img src="demo.gif" alt="Face Swap Demo" width="800">
+</p>
