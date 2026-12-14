@@ -38,7 +38,7 @@ Download the latest Windows installer (`.exe`) from the [Google Drive Link](http
 Once installed, the application is ready to use.
 
 - Select your preferred CPU or GPU processing mode.
-- Configure your face-swapping settings.
+- Model is downloaded automatically.
 - Enable real-time face swapping when needed.
 - Toggle virtual camera integration ON to use it with supported video conferencing applications like **google meet**, **zoom** and **microsoft teams**.
   <img width="1185" height="795" alt="Screenshot 2026-12-14 115139" src="https://github.com/user-attachments/assets/9ebf22cb-f7e4-4e79-8e6b-a9421192920b" />
