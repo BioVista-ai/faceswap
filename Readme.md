@@ -2,9 +2,37 @@
 
 Getting started with AI Face Swap is simple. No programming knowledge, Python installation, or manual dependency configuration is required.
 
+##  Disclaimer
+
+Users are expected to use this software responsibly, ethically, and in compliance with applicable laws and regulations.
+
+When using the likeness, image, or identity of a real person, users must obtain appropriate consent and respect that individual's privacy, rights, and dignity.
+
+AI-generated or manipulated media should be clearly disclosed as synthetic or AI-generated when shared or published, particularly when its authenticity could reasonably be misunderstood.
+
+- Ethical Use: Users are expected to use this software responsibly, ethically, and in compliance with applicable laws and regulations.
+
+- The software incorporates built-in content safety checks designed to restrict the processing of inappropriate or sensitive material, including:
+
+Nudity and sexually explicit content.
+
+Graphic violence and disturbing imagery.
+
+Sensitive or potentially harmful visual material.
+
+Other content restricted by the application's safety policies.
+
+- Legal Compliance: Users are solely responsible for ensuring that their use of this software complies with all applicable laws, regulations, intellectual property rights, privacy requirements, and platform policies.
+
+- User Responsibility: Users assume full responsibility for the content they create, process, distribute, or publish using this software.
+
+The project developers and maintainers do not endorse, encourage, or accept responsibility for unauthorized impersonation, deception, harassment, fraud, or other unlawful or harmful activities carried out by end users.
+
+Nothing in this disclaimer removes any liability that cannot legally be excluded under applicable law.
+
 ### 1. Download the Installer
 
-Download the latest Windows installer (`.exe`) from the [Releases](YOUR_GITHUB_RELEASES_URL) page.
+Download the latest Windows installer (`.exe`) from the [Google Drive Link](YOUR_GITHUB_RELEASES_URL) page.
 
 ### 2. Install the Application
 
