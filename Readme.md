@@ -41,6 +41,9 @@ Once installed, the application is ready to use.
 - Configure your face-swapping settings.
 - Enable real-time face swapping when needed.
 - Toggle virtual camera integration ON to use it with supported video conferencing applications.
+  <img width="1185" height="795" alt="Screenshot 2026-12-14 115139" src="https://github.com/user-attachments/assets/9ebf22cb-f7e4-4e79-8e6b-a9421192920b" />
+  <img width="1188" height="797" alt="2026-12-14 11_52_23-Downloads and 2 more tabs - File Explorer" src="https://github.com/user-attachments/assets/69382dd0-bf8c-4095-b776-6a826b4e947b" />
+
 
 **That's it! No Python installation, Git commands, manual dependency installation, or developer setup required.**
 
@@ -51,4 +54,8 @@ Once installed, the application is ready to use.
 - RAM sufficient for the selected AI models.
 - Compatible NVIDIA GPU for CUDA acceleration (optional).
 - Internet connection may be required for initial model downloads or updates, depending on the release.
+
+### Result
+
+
 
