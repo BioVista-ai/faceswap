@@ -39,7 +39,7 @@ Once installed, the application is ready to use.
 
 - Select your preferred CPU or GPU processing mode.
 - Model is downloaded automatically.
-- Enable real-time face swapping when needed.
+- Select **Live mode** on the UI for enabling real-time face swapping.
 - Toggle virtual camera integration ON to use it with supported video conferencing applications like **google meet**, **zoom** and **microsoft teams**.
   <img width="1185" height="795" alt="Screenshot 2026-12-14 115139" src="https://github.com/user-attachments/assets/9ebf22cb-f7e4-4e79-8e6b-a9421192920b" />
   <img width="1188" height="797" alt="2026-12-14 11_52_23-Downloads and 2 more tabs - File Explorer" src="https://github.com/user-attachments/assets/69382dd0-bf8c-4095-b776-6a826b4e947b" />
