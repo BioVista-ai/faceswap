@@ -8,10 +8,9 @@ Download the latest Windows installer (`.exe`) from the [Releases](YOUR_GITHUB_R
 
 ### 2. Install the Application
 
-1. Locate the downloaded `.exe` installer.
-2. Double-click the installer to start the installation.
-3. Follow the on-screen installation instructions.
-4. Launch AI Face Swap from your desktop shortcut or Windows Start Menu.
+ <img width="498" height="387" alt="Screenshot 2026-12-14 094027" src="https://github.com/user-attachments/assets/849b45a8-5293-44cd-8651-633d40ee8db0" />
+ <img width="1124" height="781" alt="Screenshot 2026-12-14 094354" src="https://github.com/user-attachments/assets/70d3312b-a35e-448a-b0b6-8acf0f9b5a4d" />
+
 
 ### 3. Start Using AI Face Swap
 
