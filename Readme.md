@@ -8,7 +8,8 @@ Download the latest Windows installer (`.exe`) from the [Releases](YOUR_GITHUB_R
 
 ### 2. Install the Application
 
- <img width="498" height="387" alt="Screenshot 2026-12-14 094027" src="https://github.com/user-attachments/assets/849b45a8-5293-44cd-8651-633d40ee8db0" />
+ <img width="504" height="393" alt="Screenshot 2026-12-14 094049" src="https://github.com/user-attachments/assets/2fe73352-543d-4c92-ad0f-3d7661bc5f55" />
+
  <img width="1124" height="781" alt="Screenshot 2026-12-14 094354" src="https://github.com/user-attachments/assets/70d3312b-a35e-448a-b0b6-8acf0f9b5a4d" />
 
 
