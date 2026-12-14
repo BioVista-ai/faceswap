@@ -56,6 +56,8 @@ Once installed, the application is ready to use.
 - Internet connection may be required for initial model downloads or updates, depending on the release.
 
 ### Result
+- Testing will be processed on CPU with 12th core i7 and 16GB RAM.
+  
 <p align="center">
   <img src="demo.gif" alt="Face Swap Demo" width="800">
 </p>
