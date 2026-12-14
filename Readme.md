@@ -12,15 +12,7 @@ AI-generated or manipulated media should be clearly disclosed as synthetic or AI
 
 - Ethical Use: Users are expected to use this software responsibly, ethically, and in compliance with applicable laws and regulations.
 
-- The software incorporates built-in content safety checks designed to restrict the processing of inappropriate or sensitive material, including:
-
-Nudity and sexually explicit content.
-
-Graphic violence and disturbing imagery.
-
-Sensitive or potentially harmful visual material.
-
-Other content restricted by the application's safety policies.
+- The software incorporates built-in content safety checks designed to restrict the processing of inappropriate or sensitive material.
 
 - Legal Compliance: Users are solely responsible for ensuring that their use of this software complies with all applicable laws, regulations, intellectual property rights, privacy requirements, and platform policies.
 
