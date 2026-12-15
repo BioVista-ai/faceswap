@@ -1,3 +1,4 @@
+<img width="1186" height="796" alt="Screenshot 2026-12-15 063716" src="https://github.com/user-attachments/assets/b766caac-af4d-4cb4-971b-1ddec3e727dd" />
 ## 📦 Installation
 
 Getting started with AI Face Swap is simple. No programming knowledge, Python installation, or manual dependency configuration is required.
