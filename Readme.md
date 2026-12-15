@@ -40,6 +40,7 @@ Once installed, the application is ready to use.
 - Select **Live mode** on the UI for enabling real-time face swapping.
 - Toggle virtual camera integration ON to use it with supported video conferencing applications like **google meet**, **zoom** and **microsoft teams**.
   
+<img width="1188" height="798" alt="3" src="https://github.com/user-attachments/assets/b31d11cf-da4d-43d7-879e-b80d38b156d6" />
 
 
 **That's it! No Python installation, Git commands, manual dependency installation, or developer setup required.**
