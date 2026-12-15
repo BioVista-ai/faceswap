@@ -24,7 +24,7 @@ Nothing in this disclaimer removes any liability that cannot legally be excluded
 
 ### 1. Download the Installer
 
-Download the latest Windows installer (`.exe`) from the [Google Drive Link](https://drive.google.com/file/d/1jyEakF_qjkXjODI-WjAPt6rNShFZm5oP/view?usp=drive_link).
+Download the latest Windows installer (`.exe`) from the [Google Drive Link](https://drive.google.com/file/d/1Oh4Hj22CLIJnyE4eCtZv0lS19upcbGts/view?usp=drive_link).
 
 ### 2. Install the Application
 
