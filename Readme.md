@@ -28,9 +28,6 @@ Download the latest Windows installer (`.exe`) from the [Google Drive Link](http
 
 ### 2. Install the Application
 
- <img width="504" height="393" alt="Screenshot 2026-12-14 094049" src="https://github.com/user-attachments/assets/2fe73352-543d-4c92-ad0f-3d7661bc5f55" />
-
- <img width="1124" height="781" alt="Screenshot 2026-12-14 094354" src="https://github.com/user-attachments/assets/70d3312b-a35e-448a-b0b6-8acf0f9b5a4d" />
 
 
 ### 3. Start Using AI Face Swap
@@ -41,8 +38,7 @@ Once installed, the application is ready to use.
 - Model is downloaded automatically.
 - Select **Live mode** on the UI for enabling real-time face swapping.
 - Toggle virtual camera integration ON to use it with supported video conferencing applications like **google meet**, **zoom** and **microsoft teams**.
-  <img width="1185" height="795" alt="Screenshot 2026-12-14 115139" src="https://github.com/user-attachments/assets/9ebf22cb-f7e4-4e79-8e6b-a9421192920b" />
-  <img width="1188" height="797" alt="2026-12-14 11_52_23-Downloads and 2 more tabs - File Explorer" src="https://github.com/user-attachments/assets/69382dd0-bf8c-4095-b776-6a826b4e947b" />
+  
 
 
 **That's it! No Python installation, Git commands, manual dependency installation, or developer setup required.**
