@@ -55,6 +55,7 @@ Once installed, the application is ready to use.
 
 ### Result
 - Testing is processed on CPU with 12th core i7 and 16GB RAM.
+- Using GPU above 3060 is much faster, and real time with 30 FPS.
   
 <p align="center">
   <img src="demo.gif" alt="Face Swap Demo" width="800">
